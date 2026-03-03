@@ -1,6 +1,10 @@
 # Curriculum-DNA-Part-I
 Curriculum DNA Part I-Learning Outcomes
 
+<div align="center">
+  <img width="703" height="936" alt="Curriculum DNA Part I" src="https://github.com/user-attachments/assets/00d25334-2e32-4fc1-8cad-6d20d4d28c5c" />
+</div>
+
 <div class="prose max-w-none leading-relaxed">
   <p>
     ผมเริ่มต้นจากการเป็นอาจารย์ผู้สอนในห้องเรียน ก่อนจะก้าวสู่บทบาทที่เกี่ยวข้องกับการออกแบบหลักสูตร
